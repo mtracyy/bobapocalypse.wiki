@@ -42,7 +42,7 @@ The player's boba is located top middle of the screen. There will be randomly si
 
 
 #### Controls/Input
-Swipe left or right to travel between the rows.
+Swipe left or right to travel between the 3 possible paths.
 
 #### Classes/SKS
 * Classes
