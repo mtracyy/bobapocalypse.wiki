@@ -67,18 +67,20 @@ _planning your game_
 
 #### Week 2
 _finishing a playable build_
-* Implement player movement w/ constraints: 1 to 2 days
+* Implement player movement w/ constraints: 1 - 2 days
+  * Swipe left and right to move - 4 hrs
+  * movement bounded - 2 hrs
 * Contact with player (score): 1 day
-* Scrolling boba movement, random intervals using timer (?) 4 - 5 days
+* Scrolling boba movement, random intervals using timer (?) 2 - 3 days
 
 #### Week 3
 * Infinite scrolling boba movement (cont. if not yet done): 1 - 2 days
-* Implement special enemies (straw): 3 days
+* Implement special enemies and power-ups (straw): 3 - 4 days
 
 #### Week 4
 * Main Menu: 1 - 2 days
 * Game Over Screen: 1 day
-* Implement Scene change w/ new textures (????): 5 days
+* Implement Scene change w/ new textures (????): 3 days
 
 #### Week 5
 _starting the polish_
