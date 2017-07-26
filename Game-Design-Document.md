@@ -92,5 +92,6 @@ _starting the polish_
 
 #### Week 6
 _submitting to the App Store; demo day on Saturday!_
-* implement unlockables/customizables
+* implement unlockables/customizables: 1 day
+* implement "automatic level-up" so you can start at a higher score that you have already achieved: 3 days
 [Back to top ^](#)
