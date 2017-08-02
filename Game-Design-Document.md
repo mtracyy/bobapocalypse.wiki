@@ -74,10 +74,12 @@ _finishing a playable build_
 * Scrolling boba movement, random intervals using timer (?) 2 - 3 days
 
 #### Week 3
-* Infinite scrolling boba movement (cont. if not yet done): 1 - 2 days
+* ~~Infinite scrolling boba movement (cont. if not yet done): 1 - 2 days~~
 * Implement special enemies and power-ups (straw): 3 - 4 days
+* Coin count
 
 #### Week 4
+* 
 * Main Menu: 1 - 2 days
 * Game Over Screen: 1 day
 * Implement Scene change w/ new textures (????): 3 days
